@@ -18,3 +18,4 @@ resources/graphics/BinaryTime.png filter=lfs diff=lfs merge=lfs -text
 resources/graphics/MatrixTime.png filter=lfs diff=lfs merge=lfs -text
 resources/graphics/RadarTime.png filter=lfs diff=lfs merge=lfs -text
 resources/graphics/EpochTime.png filter=lfs diff=lfs merge=lfs -text
+resources/graphics/HeartrateTime.png filter=lfs diff=lfs merge=lfs -text
