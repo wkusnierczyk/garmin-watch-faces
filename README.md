@@ -8,19 +8,19 @@ A collection of unconventional, minimalistic, elegant, open-source Garmin watch 
 > 
 > While there is a vast selection of watch faces available from Garmin and third party designers and developers, it appears to be difficult to find elegant, simple, innovative designs that do not focus on displaying all possible metrics at once on the small screen.
 > 
-> The **Garmin Watch Faces** collection aims at filling this gap.
+> The **Garmin Apps** collection aims at filling this gap.
 > The presented watch faces have one **key design principle**: offer something new, carefully crafted, pleasant to look at, intriguing.
 >
-> Being a free and open-source project developed in spare time, Garmin Watch Faces does not intend to provide a complete user experience.
+> Being a free and open-source project developed in spare time, Garmin Apps does not intend to provide a complete user experience.
 > The customisation options are limited, some of the watch faces do not expose any user settings at all.
 > This is partially by design (minimalism and simplicity), but contributions expanding the functionality are welcome.
 
 
 ## Availability
 
-The watch faces are available from the [Garmin Connect IQ Developer portal](https://apps.garmin.com/developer/84aa79b0-5787-481d-bb10-8c5015ac1158/apps).  
+The watch faces and apps are available from the [Garmin Connect IQ Developer portal](https://apps.garmin.com/developer/84aa79b0-5787-481d-bb10-8c5015ac1158/apps).  
 
-All faces were developed as open-source projects, and are available from GitHub. See links in the table below.
+All of them were developed as open-source projects, and are available from GitHub. See links in the table below.
 
 |Resource|Description|
 |:-|:-|
@@ -28,7 +28,7 @@ All faces were developed as open-source projects, and are available from GitHub.
 |[`ttf2bmp`](https://github.com/wkusnierczyk/ttf2bmp)|Most Garmin watches do not support scalable fonts, and require bitmap fonts with specific sizes instead. For projects listed here, TTF fonts were converted to bitmaps (`.fnt` font description and `.png` font image files) using the open source tool [`ttf2bmp`](https://github.com/wkusnierczyk/ttf2bmp).|
 |[`garmin-font-scaler`](https://github.com/wkusnierczyk/garmin-font-scaler)|To adapt the non-scalable bitmap fonts to various screen resolutions and shapes, the fonts were scaled using `ttf2bmp` with the open source automation tool [`garmin-font-scaler`](https://github.com/wkusnierczyk/garmin-font-scaler).|
 
-## Watch face collection
+## Watch faces
 
 |Screenshot|Description|
 |:-|:-|
@@ -48,3 +48,9 @@ All faces were developed as open-source projects, and are available from GitHub.
 |![Radar Time](resources/graphics/RadarTime.png)|[**Radar Time**](https://github.com/wkusnierczyk/garmin-radar-time)<br /> Current time as radar screen.|
 |![Roman Time](resources/graphics/RomanTime.png)|[**Roman Time**](https://github.com/wkusnierczyk/garmin-roman-time)<br /> Current time as Roman numerals.|
 |![Swatch Time](resources/graphics/SwatchTime.png)|[**Swatch Time**](https://github.com/wkusnierczyk/garmin-swatch-time)<br /> Time in Biel, Switzerland, as Swatch beats.|
+
+## Apps
+
+|Screenshot|Description|
+|:-|:-|
+|![Rockits](resources/graphics/Rockits.png)|[**Rockits**](https://github.com/wkusnierczyk/garmin-rockits)<br /> A rock-shooting arcade game for round watches: turn, thrust and fire on the buttons, and shoot the rocks before they hit your ship. Premium adds a shield, rocks that bounce off each other, and steering by tilting the watch. Coming to the Connect IQ store as Lite and Premium.|
