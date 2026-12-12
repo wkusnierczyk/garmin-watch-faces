@@ -1,6 +1,6 @@
-# Garmin Watch Faces
+# Garmin Apps
 
-A collection of unconventional, minimalistic, elegant, open-source Garmin watch faces.
+A collection of unconventional, minimalistic, elegant, open-source Garmin watch faces and apps.
 
 ![Faces](resources/graphics/WatchFacesHero1.png)
 
